@@ -242,8 +242,7 @@ function trackAndRedirect() {
        <script>
 function trackAndRedirect2() {
     var img = document.createElement("img");
-    // img.src = "https://ganesh-local-dev.o18-test.com/tracking/p?type=mb&m=18962&t=i&gb=1";
-   <img src="https://saytq.ttrk.io/postback?format=img&sum=10&type=conversion" width="1" height="1" /> 
+  img.src = "https://ganesh-local-dev.o18-test.com/tracking/p?type=mb&m=18962&t=i&gb=1";
    img.width = 0;
     img.height = 0;
     img.style.display = "none";
@@ -295,6 +294,27 @@ function trackAndRedirect2() {
   });
 </script>
 
+
+<button
+    type="button"
+    class="cta js-cta"
+    style="background:#2563eb; cursor:pointer;"
+    onclick="trackAndRedirect5()">
+    Red Track - Pixel
+</button>
+
+<script>
+function trackAndRedirect5() {
+    var img = document.createElement("img");
+
+    img.src = "https://saytq.ttrk.io/postback?format=img&sum=10&type=conversion";
+    img.width = 1;
+    img.height = 1;
+    img.style.display = "none";
+
+    document.body.appendChild(img);
+}
+</script>
 
 
          
