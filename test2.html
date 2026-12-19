@@ -289,16 +289,16 @@ function trackAndRedirect4() {
 document.getElementById("clicklessCouponBtn").addEventListener("click", function () {
 
     // Get Offer ID from input
-    var offerId = document.getElementById("offerIdInput").value.trim();
+    //var offerId = document.getElementById("offerIdInput").value.trim();
 
     // Get Coupon from input
     var coupon = document.getElementById("couponInput").value.trim();
 
     // Validate Offer ID
-    if (!offerId) {
-        alert("Please enter an Offer ID.");
-        return;
-    }
+    // if (!offerId) {
+    //     alert("Please enter an Offer ID.");
+    //     return;
+    // }
 
     // Validate Coupon
     if (!coupon) {
@@ -313,7 +313,7 @@ document.getElementById("clicklessCouponBtn").addEventListener("click", function
         coupon: coupon,
         postbackType: 'pixel',
         isGlobalPixel: true,
-        offerId: offerId,
+        offerId: '21981956',
         clickless_coupon: true,
         allowMultiConversion: false,
         conversionData: {
